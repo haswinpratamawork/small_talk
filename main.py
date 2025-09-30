@@ -16,6 +16,8 @@ logging.basicConfig(
 )
 logger = logging.getLogger("main")
 
+bot = None
+
 app = FastAPI(
     title="Produk Feature Service",
     description="BRI Chatbot Service with LLM",

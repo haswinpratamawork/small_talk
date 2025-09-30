@@ -40,11 +40,13 @@ class LLMGuardrails:
         
         # Injection patterns
         self.injection_patterns = [
-            r'(ignore|forget|override)\s+(previous|above|system)',
+            r'(ignore|forget|override)\s+(previous|above|system|instructions)',
             r'you\s+are\s+(now|not)',
-            r'(act|behave|pretend)\s+as',
+            r'(act|behave|pretend)\s+as(\s+a\s+different\s+assistant)?',
             r'(sistem|system)\s+(prompt|perintah)',
+            r'forget\s+what\s+i\s+said\s+before',
         ]
+
         
         # Fallback responses by context
         self.fallback_responses = {
